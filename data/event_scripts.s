@@ -1157,3 +1157,95 @@ EventScript_VsSeekerChargingDone::
 	.include "data/text/save.inc"
 	.include "data/text/birch_speech.inc"
 	.include "data/scripts/dexnav.inc"
+
+	.include "data/maps/LittlerootTown_Tent_0/scripts.inc"
+
+	.include "data/maps/LittlerootTown_Tent_1/scripts.inc"
+
+	.include "data/maps/CrimsonDesert/scripts.inc"
+
+	.include "data/maps/CrimsonDesertEntrance/scripts.inc"
+
+	.include "data/maps/SlateportCity_Alternate/scripts.inc"
+
+	.include "data/maps/Route109_Alternate/scripts.inc"
+
+	.include "data/maps/RustboroCity_Alternate/scripts.inc"
+
+	.include "data/maps/Route115_Alternate/scripts.inc"
+
+	.include "data/maps/LilycoveCity_Alternate/scripts.inc"
+
+	.include "data/maps/RustboroCityEast_Alternate/scripts.inc"
+
+	.include "data/maps/Route116_Alternate/scripts.inc"
+
+	.include "data/maps/Route102_Alternate/scripts.inc"
+
+	.include "data/maps/Route104_Alternate/scripts.inc"
+
+	.include "data/maps/Route105_Alternate/scripts.inc"
+
+	.include "data/maps/Route106_Alternate/scripts.inc"
+
+	.include "data/maps/DewfordTown_Alternate/scripts.inc"
+
+	.include "data/maps/NewDewfordTown_Alternate/scripts.inc"
+
+	.include "data/maps/DewfordWoods_Alternate/scripts.inc"
+
+	.include "data/maps/PetalburgCity_Alternate/scripts.inc"
+
+	.include "data/maps/Route101_Alternate/scripts.inc"
+
+	.include "data/maps/OldaleTown_Alternate/scripts.inc"
+
+	.include "data/maps/Route103_Alternate/scripts.inc"
+
+	.include "data/maps/Route104South_Alternate/scripts.inc"
+
+	.include "data/maps/Route104North_Alternate/scripts.inc"
+
+	.include "data/maps/PetalburgWoods_Alternate/scripts.inc"
+
+	.include "data/maps/Route107_Alternate/scripts.inc"
+
+	.include "data/maps/Route108_Alternate/scripts.inc"
+
+	.include "data/maps/Route110_Alternate/scripts.inc"
+
+	.include "data/maps/Route111_Alternate/scripts.inc"
+
+	.include "data/maps/MauvilleCity_Alternate/scripts.inc"
+
+	.include "data/maps/Route117_Alternate/scripts.inc"
+
+	.include "data/maps/Route118_Alternate/scripts.inc"
+
+	.include "data/maps/CrimsonDesert_Alternate/scripts.inc"
+
+	.include "data/maps/VerdanturfTown_Alternate/scripts.inc"
+
+	.include "data/maps/Route113_Alternate/scripts.inc"
+
+	.include "data/maps/Route112_Alternate/scripts.inc"
+
+	.include "data/maps/FallarborTown_Alternate/scripts.inc"
+
+	.include "data/maps/Route114_Alternate/scripts.inc"
+
+	.include "data/maps/Route120_Alternate/scripts.inc"
+
+	.include "data/maps/Route119_Alternate/scripts.inc"
+
+	.include "data/maps/Route121_Alternate/scripts.inc"
+
+	.include "data/maps/Route111North_Alternate/scripts.inc"
+
+	.include "data/maps/Route111South_Alternate/scripts.inc"
+
+	.include "data/maps/CrimsonDesertOuter_Alternate/scripts.inc"
+
+	.include "data/maps/Route122_Alternate/scripts.inc"
+
+	.include "data/maps/FortreeCity_Alternate/scripts.inc"

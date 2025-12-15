@@ -16873,3 +16873,83 @@ Double Battle: No
 Kyogre
 Level: 5
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+
+=== TRAINER_TEST_LITTLEROOT ===
+Name: TEST
+Class: Rival
+Pic: Red
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Basic Trainer
+
+Weedle
+Ability: Intimidate
+Level: 2
+Quirky Nature
+IVs: 31 HP / 0 Atk / 0 Def / 31 SpA / 31 SpD / 31 Spe
+- Knock Off
+
+=== TRAINER_TEST_ROXANNE ===
+Name: ROXANNE
+Class: Leader
+Pic: Leader Roxanne
+Gender: Female
+Music: Elite Four
+Double Battle: No
+AI: Basic Trainer
+
+Piloswine @ Hard Stone  
+Ability: Thick Fat  
+Level: 16  
+Lonely Nature  
+- Ancient Power  
+- Bite  
+- Ice Shard  
+- Bulldoze  
+
+Baltoy @ Assault Vest  
+Ability: Levitate  
+Level: 16  
+Relaxed Nature  
+- Ancient Power  
+- Bulldoze  
+- Psybeam  
+- Signal Beam  
+
+Yamask @ Leftovers  
+Ability: Mummy  
+Level: 16  
+Calm Nature  
+- Ancient Power  
+- Calm Mind  
+- Hex  
+- Will-O-Wisp  
+
+Elgyem @ Sitrus Berry  
+Ability: Synchronize  
+IVs: 31 HP / 31 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
+Level: 16  
+Modest Nature  
+- Ancient Power  
+- Psybeam  
+- Hidden Power
+- Substitute  
+
+Shieldon @ Weakness Policy  
+Ability: Sturdy  
+Level: 16  
+Sassy Nature  
+- Ancient Power  
+- Heavy Slam  
+- Dig  
+- Swagger  
+
+Spiritomb @ Roseli Berry  
+Ability: Cursed Body  
+Level: 16  
+Quiet Nature  
+- Ancient Power  
+- Sucker Punch  
+- Shadow Ball  
+- Taunt  

@@ -1,0 +1,31 @@
+{
+  "id": "MAP_CRIMSON_DESERT_ALTERNATE",
+  "name": "CrimsonDesert_Alternate",
+  "layout": "LAYOUT_CRIMSON_DESERT_ALTERNATE",
+  "music": "MUS_DUMMY",
+  "region_map_section": "MAPSEC_CRIMSON_DESERT_INNER",
+  "requires_flash": false,
+  "weather": "WEATHER_SANDSTORM",
+  "map_type": "MAP_TYPE_ROUTE",
+  "allow_cycling": true,
+  "allow_escaping": false,
+  "allow_running": true,
+  "show_map_name": true,
+  "battle_scene": "MAP_BATTLE_SCENE_NORMAL",
+  "connections": [
+    {
+      "map": "MAP_CRIMSON_DESERT_OUTER_ALTERNATE",
+      "offset": 21,
+      "direction": "left"
+    },
+    {
+      "map": "MAP_ROUTE111NORTH_ALTERNATE",
+      "offset": -15,
+      "direction": "left"
+    }
+  ],
+  "object_events": [],
+  "warp_events": [],
+  "coord_events": [],
+  "bg_events": []
+}

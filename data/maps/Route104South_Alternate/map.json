@@ -1,0 +1,60 @@
+{
+  "id": "MAP_ROUTE104SOUTH_ALTERNATE",
+  "name": "Route104South_Alternate",
+  "layout": "LAYOUT_ROUTE104SOUTH_ALTERNATE",
+  "music": "MUS_ROUTE104",
+  "region_map_section": "MAPSEC_ROUTE_104",
+  "requires_flash": false,
+  "weather": "WEATHER_SUNNY",
+  "map_type": "MAP_TYPE_ROUTE",
+  "allow_cycling": true,
+  "allow_escaping": false,
+  "allow_running": true,
+  "show_map_name": true,
+  "battle_scene": "MAP_BATTLE_SCENE_NORMAL",
+  "connections": [
+    {
+      "map": "MAP_ROUTE105_ALTERNATE",
+      "offset": 0,
+      "direction": "down"
+    },
+    {
+      "map": "MAP_PETALBURG_CITY_ALTERNATE",
+      "offset": -1,
+      "direction": "right"
+    }
+  ],
+  "object_events": [],
+  "warp_events": [
+    {
+      "x": 8,
+      "y": 5,
+      "elevation": 0,
+      "dest_map": "MAP_PETALBURG_WOODS_ALTERNATE",
+      "dest_warp_id": "0"
+    },
+    {
+      "x": 9,
+      "y": 5,
+      "elevation": 0,
+      "dest_map": "MAP_PETALBURG_WOODS_ALTERNATE",
+      "dest_warp_id": "1"
+    },
+    {
+      "x": 30,
+      "y": 9,
+      "elevation": 0,
+      "dest_map": "MAP_PETALBURG_WOODS_ALTERNATE",
+      "dest_warp_id": "2"
+    },
+    {
+      "x": 31,
+      "y": 9,
+      "elevation": 0,
+      "dest_map": "MAP_PETALBURG_WOODS_ALTERNATE",
+      "dest_warp_id": "3"
+    }
+  ],
+  "coord_events": [],
+  "bg_events": []
+}

@@ -1,0 +1,31 @@
+{
+  "id": "MAP_FALLARBOR_TOWN_ALTERNATE",
+  "name": "FallarborTown_Alternate",
+  "layout": "LAYOUT_FALLARBOR_TOWN_ALTERNATE",
+  "music": "MUS_FALLARBOR",
+  "region_map_section": "MAPSEC_FALLARBOR_TOWN",
+  "requires_flash": false,
+  "weather": "WEATHER_SUNNY",
+  "map_type": "MAP_TYPE_TOWN",
+  "allow_cycling": true,
+  "allow_escaping": false,
+  "allow_running": true,
+  "show_map_name": true,
+  "battle_scene": "MAP_BATTLE_SCENE_NORMAL",
+  "connections": [
+    {
+      "map": "MAP_ROUTE114_ALTERNATE",
+      "offset": 0,
+      "direction": "left"
+    },
+    {
+      "map": "MAP_ROUTE113_ALTERNATE",
+      "offset": 0,
+      "direction": "right"
+    }
+  ],
+  "object_events": [],
+  "warp_events": [],
+  "coord_events": [],
+  "bg_events": []
+}

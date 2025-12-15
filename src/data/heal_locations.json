@@ -131,6 +131,42 @@
       "map": "MAP_BATTLE_FRONTIER_OUTSIDE_EAST",
       "x": 3,
       "y": 52
+    },
+    {
+      "id": "HEAL_LOCATION_OLDALE_TOWN_2",
+      "map": "MAP_OLDALE_TOWN",
+      "x": 10,
+      "y": 10
+    },
+    {
+      "id": "HEAL_LOCATION_PETALBURG_CITY_2",
+      "map": "MAP_PETALBURG_CITY",
+      "x": 15,
+      "y": 15
+    },
+    {
+      "id": "HEAL_LOCATION_MAUVILLE_CITY_2",
+      "map": "MAP_MAUVILLE_CITY",
+      "x": 20,
+      "y": 10
+    },
+    {
+      "id": "HEAL_LOCATION_VERDANTURF_TOWN_2",
+      "map": "MAP_VERDANTURF_TOWN",
+      "x": 10,
+      "y": 10
+    },
+    {
+      "id": "HEAL_LOCATION_FALLARBOR_TOWN_2",
+      "map": "MAP_FALLARBOR_TOWN",
+      "x": 10,
+      "y": 10
+    },
+    {
+      "id": "HEAL_LOCATION_FORTREE_CITY_2",
+      "map": "MAP_FORTREE_CITY",
+      "x": 20,
+      "y": 10
     }
   ]
 }

@@ -1,0 +1,9 @@
+mapscripts LittlerootTown_Tent_0_MapScripts {}
+
+script LittlerootTown_Tent_0_EventScript_Boy_0{
+	lockall
+	faceplayer
+	msgbox("I'm new in town.")
+	releaseall
+	end
+}

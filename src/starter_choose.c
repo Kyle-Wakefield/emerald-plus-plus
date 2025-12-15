@@ -10,6 +10,7 @@
 #include "palette.h"
 #include "pokedex.h"
 #include "pokemon.h"
+#include "random.h"
 #include "scanline_effect.h"
 #include "sound.h"
 #include "sprite.h"
@@ -110,12 +111,18 @@ static const u8 sStarterLabelCoords[STARTER_MON_COUNT][2] =
     {8, 4},
 };
 
-static const u16 sStarterMon[STARTER_MON_COUNT] =
+static const u16 grassStarters[6] = {SPECIES_BULBASAUR, SPECIES_CHIKORITA, SPECIES_TREECKO, SPECIES_TURTWIG, SPECIES_SNIVY, SPECIES_CHESPIN};
+static const u16 fireStarters[6] = {SPECIES_CHARMANDER, SPECIES_CYNDAQUIL, SPECIES_TORCHIC, SPECIES_CHIMCHAR, SPECIES_TEPIG, SPECIES_FENNEKIN};
+static const u16 waterStarters[6] = {SPECIES_SQUIRTLE, SPECIES_TOTODILE, SPECIES_MUDKIP, SPECIES_PIPLUP, SPECIES_OSHAWOTT, SPECIES_FROAKIE};
+
+static u16 sStarterMon[STARTER_MON_COUNT];
+
+void randomizeStarters(void)
 {
-    SPECIES_TREECKO,
-    SPECIES_TORCHIC,
-    SPECIES_MUDKIP,
-};
+  sStarterMon[0] = RandomElement(RNG_RANDOM_STARTER, grassStarters);
+  sStarterMon[1] = RandomElement(RNG_RANDOM_STARTER, fireStarters);
+  sStarterMon[2] = RandomElement(RNG_RANDOM_STARTER, waterStarters);
+}
 
 static const struct BgTemplate sBgTemplates[3] =
 {
@@ -371,7 +378,7 @@ static void VblankCB_StarterChoose(void)
 #define sTaskId data[0]
 #define sBallId data[1]
 
-void CB2_ChooseStarter(void)
+void CB2_ChooseStarter()
 {
     u8 taskId;
     u8 spriteId;

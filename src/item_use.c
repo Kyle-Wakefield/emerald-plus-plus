@@ -81,6 +81,10 @@ static void CB2_OpenPokeblockFromBag(void);
 static void ItemUseOnFieldCB_Honey(u8 taskId);
 static bool32 IsValidLocationForVsSeeker(void);
 
+//New items
+
+static void ItemUseCB_HealKit(u8);
+
 static const u8 sText_CantDismountBike[] = _("You can't dismount your BIKE here.{PAUSE_UNTIL_PRESS}");
 static const u8 sText_ItemFinderNearby[] = _("Huh?\nThe ITEMFINDER's responding!\pThere's an item buried around here!{PAUSE_UNTIL_PRESS}");
 static const u8 sText_ItemFinderOnTop[] = _("Oh!\nThe ITEMFINDER's shaking wildly!{PAUSE_UNTIL_PRESS}");
@@ -1612,6 +1616,23 @@ void ItemUseOutOfBattle_TownMap(u8 taskId)
         // TODO: handle key items with callbacks to menus allow to be used by registering them.
         DisplayDadsAdviceCannotUseItemMessage(taskId, gTasks[taskId].tUsingRegisteredKeyItem);
     }
+}
+
+//New items
+
+extern u8 HealKitHealScript[];
+
+void ItemUseOutOfBattle_HealKit(u8 taskId)
+{
+    sItemUseOnFieldCB = ItemUseCB_HealKit;
+    SetUpItemUseOnFieldCallback(taskId);
+}
+
+void ItemUseCB_HealKit(u8 taskId)
+{
+    LockPlayerFieldControls();
+    ScriptContext_SetupScript(HealKitHealScript);
+    DestroyTask(taskId);
 }
 
 #undef tUsingRegisteredKeyItem

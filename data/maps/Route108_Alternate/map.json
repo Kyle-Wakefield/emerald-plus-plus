@@ -1,0 +1,31 @@
+{
+  "id": "MAP_ROUTE108_ALTERNATE",
+  "name": "Route108_Alternate",
+  "layout": "LAYOUT_ROUTE108_ALTERNATE",
+  "music": "MUS_ROUTE104",
+  "region_map_section": "MAPSEC_ROUTE_108",
+  "requires_flash": false,
+  "weather": "WEATHER_SUNNY",
+  "map_type": "MAP_TYPE_ROUTE",
+  "allow_cycling": true,
+  "allow_escaping": false,
+  "allow_running": true,
+  "show_map_name": true,
+  "battle_scene": "MAP_BATTLE_SCENE_NORMAL",
+  "connections": [
+    {
+      "map": "MAP_ROUTE107_ALTERNATE",
+      "offset": 0,
+      "direction": "left"
+    },
+    {
+      "map": "MAP_ROUTE109_ALTERNATE",
+      "offset": -39,
+      "direction": "right"
+    }
+  ],
+  "object_events": [],
+  "warp_events": [],
+  "coord_events": [],
+  "bg_events": []
+}

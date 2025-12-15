@@ -131,3 +131,14 @@ Movement_PkmnCenterNurse_Bow:
 Movement_PkmnCenterNurse_Turn:
 	walk_in_place_faster_left
 	step_end
+
+HealKitHealScript::
+playfanfare MUS_HEAL
+waitfanfare
+special HealPlayerParty
+msgbox HealKitText, MSGBOX_DEFAULT
+releaseall
+end
+
+HealKitText::
+.string "Your party was fully healed.$"

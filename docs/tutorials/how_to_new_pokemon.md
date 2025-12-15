@@ -1124,7 +1124,7 @@ You may have seen that there's a couple of duplicate fields with a "Female" suff
         FOOTPRINT(Frillish)
         .levelUpLearnset = sFrillishLevelUpLearnset,
         .teachableLearnset = sFrillishTeachableLearnset,
-        .evolutions = EVOLUTION({EVO_LEVEL, 40, SPECIES_JELLICENT}),
+        .evolutions = EVOLUTION({EVO_LEVEL, LEVEL_CAP_FLANNERY, SPECIES_JELLICENT}),
     },
 ```
 These are used to change the graphics of the Pokémon if they're female. If they're not registered, they default to the male values.

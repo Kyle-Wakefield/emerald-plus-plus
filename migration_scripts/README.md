@@ -337,7 +337,7 @@ Updates egg moves to the refactored format. Only necessary if new species have b
         .levelUpLearnset = sBulbasaurLevelUpLearnset,
         .teachableLearnset = sBulbasaurTeachableLearnset,
 +       .eggMoveLearnset = sBulbasaurEggMoveLearnset,
-        .evolutions = EVOLUTION({EVO_LEVEL, 16, SPECIES_IVYSAUR}),
+        .evolutions = EVOLUTION({EVO_LEVEL, LEVEL_CAP_ROXANNE, SPECIES_IVYSAUR}),
     },
 ```
 

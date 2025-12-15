@@ -1,0 +1,10 @@
+#define LEVEL_CAP_START         10
+#define LEVEL_CAP_ROXANNE       16
+#define LEVEL_CAP_BRAWLY        23
+#define LEVEL_CAP_WATTSON       31
+#define LEVEL_CAP_FLANNERY      40
+#define LEVEL_CAP_NORMAN        50
+#define LEVEL_CAP_WINONA        61
+#define LEVEL_CAP_TATE_AND_LIZA 73
+#define LEVEL_CAP_JUAN          86
+#define LEVEL_CAP_ELITE_FOUR   100

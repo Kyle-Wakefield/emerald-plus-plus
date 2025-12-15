@@ -1,0 +1,31 @@
+{
+  "id": "MAP_ROUTE117_ALTERNATE",
+  "name": "Route117_Alternate",
+  "layout": "LAYOUT_ROUTE117_ALTERNATE",
+  "music": "MUS_ROUTE110",
+  "region_map_section": "MAPSEC_ROUTE_117",
+  "requires_flash": false,
+  "weather": "WEATHER_SUNNY",
+  "map_type": "MAP_TYPE_ROUTE",
+  "allow_cycling": true,
+  "allow_escaping": false,
+  "allow_running": true,
+  "show_map_name": true,
+  "battle_scene": "MAP_BATTLE_SCENE_NORMAL",
+  "connections": [
+    {
+      "map": "MAP_MAUVILLE_CITY_ALTERNATE",
+      "offset": 0,
+      "direction": "right"
+    },
+    {
+      "map": "MAP_VERDANTURF_TOWN_ALTERNATE",
+      "offset": 0,
+      "direction": "left"
+    }
+  ],
+  "object_events": [],
+  "warp_events": [],
+  "coord_events": [],
+  "bg_events": []
+}

@@ -1,0 +1,26 @@
+{
+  "id": "MAP_ROUTE114_ALTERNATE",
+  "name": "Route114_Alternate",
+  "layout": "LAYOUT_ROUTE114_ALTERNATE",
+  "music": "MUS_ROUTE110",
+  "region_map_section": "MAPSEC_ROUTE_114",
+  "requires_flash": false,
+  "weather": "WEATHER_SUNNY",
+  "map_type": "MAP_TYPE_ROUTE",
+  "allow_cycling": true,
+  "allow_escaping": false,
+  "allow_running": true,
+  "show_map_name": true,
+  "battle_scene": "MAP_BATTLE_SCENE_NORMAL",
+  "connections": [
+    {
+      "map": "MAP_FALLARBOR_TOWN_ALTERNATE",
+      "offset": 0,
+      "direction": "right"
+    }
+  ],
+  "object_events": [],
+  "warp_events": [],
+  "coord_events": [],
+  "bg_events": []
+}

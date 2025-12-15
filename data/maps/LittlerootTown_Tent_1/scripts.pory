@@ -1,0 +1,9 @@
+mapscripts LittlerootTown_Tent_1_MapScripts {}
+
+script LittlerootTown_Tent_1_EventScript_Girl_0{
+	lockall
+	faceplayer
+	msgbox("This place smells terrible.")
+	releaseall
+	end
+}
