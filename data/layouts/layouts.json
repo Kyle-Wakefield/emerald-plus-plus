@@ -4495,7 +4495,7 @@
       "id": "LAYOUT_LILYCOVE_CITY_ALTERNATE",
       "name": "LilycoveCity_Alternate_Layout",
       "width": 80,
-      "height": 40,
+      "height": 63,
       "primary_tileset": "gTileset_General",
       "secondary_tileset": "gTileset_Lilycove",
       "border_filepath": "data/layouts/LilycoveCity_Alternate/border.bin",
@@ -4795,7 +4795,7 @@
       "id": "LAYOUT_ROUTE120_ALTERNATE",
       "name": "Route120_Alternate_Layout",
       "width": 40,
-      "height": 117,
+      "height": 140,
       "primary_tileset": "gTileset_General",
       "secondary_tileset": "gTileset_Fortree",
       "border_filepath": "data/layouts/Route120_Alternate/border.bin",
@@ -4870,6 +4870,296 @@
       "secondary_tileset": "gTileset_Fortree",
       "border_filepath": "data/layouts/FortreeCity_Alternate/border.bin",
       "blockdata_filepath": "data/layouts/FortreeCity_Alternate/map.bin"
+    },
+    {
+      "id": "LAYOUT_MOSSDEEP_CITY_ALTERNATE",
+      "name": "MossdeepCity_Alternate_Layout",
+      "width": 80,
+      "height": 44,
+      "primary_tileset": "gTileset_General",
+      "secondary_tileset": "gTileset_Mossdeep",
+      "border_filepath": "data/layouts/MossdeepCity_Alternate/border.bin",
+      "blockdata_filepath": "data/layouts/MossdeepCity_Alternate/map.bin"
+    },
+    {
+      "id": "LAYOUT_ROUTE124_ALTERNATE",
+      "name": "Route124_Alternate_Layout",
+      "width": 80,
+      "height": 80,
+      "primary_tileset": "gTileset_General",
+      "secondary_tileset": "gTileset_Cave",
+      "border_filepath": "data/layouts/Route124_Alternate/border.bin",
+      "blockdata_filepath": "data/layouts/Route124_Alternate/map.bin"
+    },
+    {
+      "id": "LAYOUT_ROUTE125_ALTERNATE",
+      "name": "Route125_Alternate_Layout",
+      "width": 80,
+      "height": 36,
+      "primary_tileset": "gTileset_General",
+      "secondary_tileset": "gTileset_Cave",
+      "border_filepath": "data/layouts/Route125_Alternate/border.bin",
+      "blockdata_filepath": "data/layouts/Route125_Alternate/map.bin"
+    },
+    {
+      "id": "LAYOUT_ROUTE127_ALTERNATE",
+      "name": "Route127_Alternate_Layout",
+      "width": 80,
+      "height": 80,
+      "primary_tileset": "gTileset_General",
+      "secondary_tileset": "gTileset_Mossdeep",
+      "border_filepath": "data/layouts/Route127_Alternate/border.bin",
+      "blockdata_filepath": "data/layouts/Route127_Alternate/map.bin"
+    },
+    {
+      "id": "LAYOUT_ROUTE126_ALTERNATE",
+      "name": "Route126_Alternate_Layout",
+      "width": 80,
+      "height": 80,
+      "primary_tileset": "gTileset_General",
+      "secondary_tileset": "gTileset_Mossdeep",
+      "border_filepath": "data/layouts/Route126_Alternate/border.bin",
+      "blockdata_filepath": "data/layouts/Route126_Alternate/map.bin"
+    },
+    {
+      "id": "LAYOUT_ROUTE123_ALTERNATE",
+      "name": "Route123_Alternate_Layout",
+      "width": 153,
+      "height": 20,
+      "primary_tileset": "gTileset_General",
+      "secondary_tileset": "gTileset_Lilycove",
+      "border_filepath": "data/layouts/Route123_Alternate/border.bin",
+      "blockdata_filepath": "data/layouts/Route123_Alternate/map.bin"
+    },
+    {
+      "id": "LAYOUT_GRANITE_CAVE_1F_ALTERNATE",
+      "name": "GraniteCave_1F_Alternate_Layout",
+      "width": 42,
+      "height": 15,
+      "primary_tileset": "gTileset_General",
+      "secondary_tileset": "gTileset_Cave",
+      "border_filepath": "data/layouts/GraniteCave_1F_Alternate/border.bin",
+      "blockdata_filepath": "data/layouts/GraniteCave_1F_Alternate/map.bin"
+    },
+    {
+      "id": "LAYOUT_GRANITE_CAVE_B1F_ALTERNATE",
+      "name": "GraniteCave_B1F_Alternate_Layout",
+      "width": 32,
+      "height": 26,
+      "primary_tileset": "gTileset_General",
+      "secondary_tileset": "gTileset_Cave",
+      "border_filepath": "data/layouts/GraniteCave_B1F_Alternate/border.bin",
+      "blockdata_filepath": "data/layouts/GraniteCave_B1F_Alternate/map.bin"
+    },
+    {
+      "id": "LAYOUT_GRANITE_CAVE_B2F_ALTERNATE",
+      "name": "GraniteCave_B2F_Alternate_Layout",
+      "width": 32,
+      "height": 26,
+      "primary_tileset": "gTileset_General",
+      "secondary_tileset": "gTileset_Cave",
+      "border_filepath": "data/layouts/GraniteCave_B2F_Alternate/border.bin",
+      "blockdata_filepath": "data/layouts/GraniteCave_B2F_Alternate/map.bin"
+    },
+    {
+      "id": "LAYOUT_GRANITE_CAVE_STEVENS_ROOM_ALTERNATE",
+      "name": "GraniteCave_StevensRoom_Alternate_Layout",
+      "width": 15,
+      "height": 14,
+      "primary_tileset": "gTileset_General",
+      "secondary_tileset": "gTileset_Cave",
+      "border_filepath": "data/layouts/GraniteCave_StevensRoom_Alternate/border.bin",
+      "blockdata_filepath": "data/layouts/GraniteCave_StevensRoom_Alternate/map.bin"
+    },
+    {
+      "id": "LAYOUT_METEOR_FALLS_B1F_2R_ALTERNATE",
+      "name": "MeteorFalls_B1F_2R_Alternate_Layout",
+      "width": 11,
+      "height": 18,
+      "primary_tileset": "gTileset_General",
+      "secondary_tileset": "gTileset_MeteorFalls",
+      "border_filepath": "data/layouts/MeteorFalls_B1F_2R_Alternate/border.bin",
+      "blockdata_filepath": "data/layouts/MeteorFalls_B1F_2R_Alternate/map.bin"
+    },
+    {
+      "id": "LAYOUT_METEOR_FALLS_1F_2R_ALTERNATE",
+      "name": "MeteorFalls_1F_2R_Alternate_Layout",
+      "width": 30,
+      "height": 32,
+      "primary_tileset": "gTileset_General",
+      "secondary_tileset": "gTileset_MeteorFalls",
+      "border_filepath": "data/layouts/MeteorFalls_1F_2R_Alternate/border.bin",
+      "blockdata_filepath": "data/layouts/MeteorFalls_1F_2R_Alternate/map.bin"
+    },
+    {
+      "id": "LAYOUT_METEOR_FALLS_1F_1R_ALTERNATE",
+      "name": "MeteorFalls_1F_1R_Alternate_Layout",
+      "width": 30,
+      "height": 42,
+      "primary_tileset": "gTileset_General",
+      "secondary_tileset": "gTileset_MeteorFalls",
+      "border_filepath": "data/layouts/MeteorFalls_1F_1R_Alternate/border.bin",
+      "blockdata_filepath": "data/layouts/MeteorFalls_1F_1R_Alternate/map.bin"
+    },
+    {
+      "id": "LAYOUT_METEOR_FALLS_B1F_1R_ALTERNATE",
+      "name": "MeteorFalls_B1F_1R_Alternate_Layout",
+      "width": 30,
+      "height": 38,
+      "primary_tileset": "gTileset_General",
+      "secondary_tileset": "gTileset_MeteorFalls",
+      "border_filepath": "data/layouts/MeteorFalls_B1F_1R_Alternate/border.bin",
+      "blockdata_filepath": "data/layouts/MeteorFalls_B1F_1R_Alternate/map.bin"
+    },
+    {
+      "id": "LAYOUT_METEOR_FALLS_STEVENS_CAVE_ALTERNATE",
+      "name": "MeteorFalls_StevensCave_Alternate_Layout",
+      "width": 30,
+      "height": 32,
+      "primary_tileset": "gTileset_General",
+      "secondary_tileset": "gTileset_MeteorFalls",
+      "border_filepath": "data/layouts/MeteorFalls_StevensCave_Alternate/border.bin",
+      "blockdata_filepath": "data/layouts/MeteorFalls_StevensCave_Alternate/map.bin"
+    },
+    {
+      "id": "LAYOUT_MT_PYRE_4F_ALTERNATE",
+      "name": "MtPyre_4F_Alternate_Layout",
+      "width": 13,
+      "height": 13,
+      "primary_tileset": "gTileset_General",
+      "secondary_tileset": "gTileset_Facility",
+      "border_filepath": "data/layouts/MtPyre_4F_Alternate/border.bin",
+      "blockdata_filepath": "data/layouts/MtPyre_4F_Alternate/map.bin"
+    },
+    {
+      "id": "LAYOUT_MT_PYRE_1F_ALTERNATE",
+      "name": "MtPyre_1F_Alternate_Layout",
+      "width": 22,
+      "height": 19,
+      "primary_tileset": "gTileset_General",
+      "secondary_tileset": "gTileset_Underwater",
+      "border_filepath": "data/layouts/MtPyre_1F_Alternate/border.bin",
+      "blockdata_filepath": "data/layouts/MtPyre_1F_Alternate/map.bin"
+    },
+    {
+      "id": "LAYOUT_MT_PYRE_3F_ALTERNATE",
+      "name": "MtPyre_3F_Alternate_Layout",
+      "width": 13,
+      "height": 13,
+      "primary_tileset": "gTileset_General",
+      "secondary_tileset": "gTileset_Facility",
+      "border_filepath": "data/layouts/MtPyre_3F_Alternate/border.bin",
+      "blockdata_filepath": "data/layouts/MtPyre_3F_Alternate/map.bin"
+    },
+    {
+      "id": "LAYOUT_MT_PYRE_2F_ALTERNATE",
+      "name": "MtPyre_2F_Alternate_Layout",
+      "width": 22,
+      "height": 13,
+      "primary_tileset": "gTileset_General",
+      "secondary_tileset": "gTileset_Facility",
+      "border_filepath": "data/layouts/MtPyre_2F_Alternate/border.bin",
+      "blockdata_filepath": "data/layouts/MtPyre_2F_Alternate/map.bin"
+    },
+    {
+      "id": "LAYOUT_MT_PYRE_6F_ALTERNATE",
+      "name": "MtPyre_6F_Alternate_Layout",
+      "width": 13,
+      "height": 13,
+      "primary_tileset": "gTileset_General",
+      "secondary_tileset": "gTileset_Facility",
+      "border_filepath": "data/layouts/MtPyre_6F_Alternate/border.bin",
+      "blockdata_filepath": "data/layouts/MtPyre_6F_Alternate/map.bin"
+    },
+    {
+      "id": "LAYOUT_MT_PYRE_5F_ALTERNATE",
+      "name": "MtPyre_5F_Alternate_Layout",
+      "width": 13,
+      "height": 13,
+      "primary_tileset": "gTileset_General",
+      "secondary_tileset": "gTileset_Facility",
+      "border_filepath": "data/layouts/MtPyre_5F_Alternate/border.bin",
+      "blockdata_filepath": "data/layouts/MtPyre_5F_Alternate/map.bin"
+    },
+    {
+      "id": "LAYOUT_MT_PYRE_SUMMIT_ALTERNATE",
+      "name": "MtPyre_Summit_Alternate_Layout",
+      "width": 50,
+      "height": 37,
+      "primary_tileset": "gTileset_General",
+      "secondary_tileset": "gTileset_Facility",
+      "border_filepath": "data/layouts/MtPyre_Summit_Alternate/border.bin",
+      "blockdata_filepath": "data/layouts/MtPyre_Summit_Alternate/map.bin"
+    },
+    {
+      "id": "LAYOUT_MT_PYRE_EXTERIOR_ALTERNATE",
+      "name": "MtPyre_Exterior_Alternate_Layout",
+      "width": 38,
+      "height": 51,
+      "primary_tileset": "gTileset_General",
+      "secondary_tileset": "gTileset_Facility",
+      "border_filepath": "data/layouts/MtPyre_Exterior_Alternate/border.bin",
+      "blockdata_filepath": "data/layouts/MtPyre_Exterior_Alternate/map.bin"
+    },
+    {
+      "id": "LAYOUT_SHOAL_CAVE_ENTRANCE_ROOM",
+      "name": "ShoalCave_EntranceRoom_Layout",
+      "width": 35,
+      "height": 35,
+      "primary_tileset": "gTileset_General",
+      "secondary_tileset": "gTileset_Cave",
+      "border_filepath": "data/layouts/ShoalCave_EntranceRoom/border.bin",
+      "blockdata_filepath": "data/layouts/ShoalCave_EntranceRoom/map.bin"
+    },
+    {
+      "id": "LAYOUT_SHOAL_CAVE_LOWER_ROOM",
+      "name": "ShoalCave_LowerRoom_Layout",
+      "width": 31,
+      "height": 14,
+      "primary_tileset": "gTileset_General",
+      "secondary_tileset": "gTileset_Cave",
+      "border_filepath": "data/layouts/ShoalCave_LowerRoom/border.bin",
+      "blockdata_filepath": "data/layouts/ShoalCave_LowerRoom/map.bin"
+    },
+    {
+      "id": "LAYOUT_SHOAL_CAVE_STAIRS_ROOM",
+      "name": "ShoalCave_StairsRoom_Layout",
+      "width": 21,
+      "height": 15,
+      "primary_tileset": "gTileset_General",
+      "secondary_tileset": "gTileset_Cave",
+      "border_filepath": "data/layouts/ShoalCave_StairsRoom/border.bin",
+      "blockdata_filepath": "data/layouts/ShoalCave_StairsRoom/map.bin"
+    },
+    {
+      "id": "LAYOUT_SHOAL_CAVE_INNER_ROOM",
+      "name": "ShoalCave_InnerRoom_Layout",
+      "width": 46,
+      "height": 38,
+      "primary_tileset": "gTileset_General",
+      "secondary_tileset": "gTileset_Cave",
+      "border_filepath": "data/layouts/ShoalCave_InnerRoom/border.bin",
+      "blockdata_filepath": "data/layouts/ShoalCave_InnerRoom/map.bin"
+    },
+    {
+      "id": "LAYOUT_SHOAL_CAVE_ICE_ROOM",
+      "name": "ShoalCave_IceRoom_Layout",
+      "width": 20,
+      "height": 30,
+      "primary_tileset": "gTileset_General",
+      "secondary_tileset": "gTileset_Cave",
+      "border_filepath": "data/layouts/ShoalCave_IceRoom/border.bin",
+      "blockdata_filepath": "data/layouts/ShoalCave_IceRoom/map.bin"
+    },
+    {
+      "id": "LAYOUT_ROUTE128_ALTERNATE",
+      "name": "Route128_Alternate_Layout",
+      "width": 80,
+      "height": 44,
+      "primary_tileset": "gTileset_General",
+      "secondary_tileset": "gTileset_Mossdeep",
+      "border_filepath": "data/layouts/Route128_Alternate/border.bin",
+      "blockdata_filepath": "data/layouts/Route128_Alternate/map.bin"
     }
   ]
 }

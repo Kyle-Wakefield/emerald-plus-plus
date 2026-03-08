@@ -22,6 +22,11 @@
       "map": "MAP_ROUTE122_ALTERNATE",
       "offset": 30,
       "direction": "left"
+    },
+    {
+      "map": "MAP_ROUTE124_ALTERNATE",
+      "offset": -10,
+      "direction": "right"
     }
   ],
   "object_events": [],

@@ -27,10 +27,23 @@
       "map": "MAP_LILYCOVE_CITY_ALTERNATE",
       "offset": -30,
       "direction": "right"
+    },
+    {
+      "map": "MAP_ROUTE123_ALTERNATE",
+      "offset": -80,
+      "direction": "down"
     }
   ],
   "object_events": [],
-  "warp_events": [],
+  "warp_events": [
+    {
+      "x": 49,
+      "y": 22,
+      "elevation": 0,
+      "dest_map": "MAP_MT_PYRE_2F_ALTERNATE",
+      "dest_warp_id": "0"
+    }
+  ],
   "coord_events": [],
   "bg_events": []
 }

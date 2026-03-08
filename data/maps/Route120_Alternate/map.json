@@ -27,6 +27,11 @@
       "map": "MAP_FORTREE_CITY_ALTERNATE",
       "offset": 0,
       "direction": "left"
+    },
+    {
+      "map": "MAP_ROUTE123_ALTERNATE",
+      "offset": -40,
+      "direction": "down"
     }
   ],
   "object_events": [],

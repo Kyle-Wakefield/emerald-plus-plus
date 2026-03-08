@@ -666,11 +666,40 @@
     "Route111North_Alternate",
     "Route111South_Alternate",
     "Route122_Alternate",
-    "FortreeCity_Alternate"
+    "FortreeCity_Alternate",
+    "MossdeepCity_Alternate",
+    "Route124_Alternate",
+    "Route125_Alternate",
+    "Route127_Alternate",
+    "Route126_Alternate",
+    "Route123_Alternate",
+    "Route128_Alternate"
   ],
   "gMapGroup_Dungeons_Alternate": [
     "PetalburgWoods_Alternate",
     "CrimsonDesert_Alternate",
-    "CrimsonDesertOuter_Alternate"
+    "CrimsonDesertOuter_Alternate",
+    "GraniteCave_1F_Alternate",
+    "GraniteCave_B1F_Alternate",
+    "GraniteCave_B2F_Alternate",
+    "GraniteCave_StevensRoom_Alternate",
+    "MeteorFalls_1F_1R_Alternate",
+    "MeteorFalls_1F_2R_Alternate",
+    "MeteorFalls_B1F_1R_Alternate",
+    "MeteorFalls_B1F_2R_Alternate",
+    "MeteorFalls_StevensCave_Alternate",
+    "MtPyre_1F_Alternate",
+    "MtPyre_2F_Alternate",
+    "MtPyre_3F_Alternate",
+    "MtPyre_4F_Alternate",
+    "MtPyre_5F_Alternate",
+    "MtPyre_6F_Alternate",
+    "MtPyre_Exterior_Alternate",
+    "MtPyre_Summit_Alternate",
+    "ShoalCave_EntranceRoom",
+    "ShoalCave_InnerRoom",
+    "ShoalCave_StairsRoom",
+    "ShoalCave_LowerRoom",
+    "ShoalCave_IceRoom"
   ]
 }

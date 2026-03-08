@@ -23,6 +23,8 @@
 #include "constants/metatile_labels.h"
 #include "constants/songs.h"
 
+extern const u16 gTilesetPalettes_SecretBase[][16];
+
 
 EWRAM_DATA struct MapPosition gPlayerFacingPosition = {0};
 

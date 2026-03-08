@@ -1249,3 +1249,61 @@ EventScript_VsSeekerChargingDone::
 	.include "data/maps/Route122_Alternate/scripts.inc"
 
 	.include "data/maps/FortreeCity_Alternate/scripts.inc"
+
+	.include "data/maps/MossdeepCity_Alternate/scripts.inc"
+
+	.include "data/maps/Route124_Alternate/scripts.inc"
+
+	.include "data/maps/Route125_Alternate/scripts.inc"
+
+	.include "data/maps/Route127_Alternate/scripts.inc"
+
+	.include "data/maps/Route126_Alternate/scripts.inc"
+
+	.include "data/maps/Route123_Alternate/scripts.inc"
+
+	.include "data/maps/GraniteCave_1F_Alternate/scripts.inc"
+
+	.include "data/maps/GraniteCave_B1F_Alternate/scripts.inc"
+
+	.include "data/maps/GraniteCave_B2F_Alternate/scripts.inc"
+
+	.include "data/maps/GraniteCave_StevensRoom_Alternate/scripts.inc"
+
+	.include "data/maps/MeteorFalls_1F_2R_Alternate/scripts.inc"
+
+	.include "data/maps/MeteorFalls_B1F_2R_Alternate/scripts.inc"
+
+	.include "data/maps/MeteorFalls_1F_1R_Alternate/scripts.inc"
+
+	.include "data/maps/MeteorFalls_B1F_1R_Alternate/scripts.inc"
+
+	.include "data/maps/MeteorFalls_StevensCave_Alternate/scripts.inc"
+
+	.include "data/maps/MtPyre_4F_Alternate/scripts.inc"
+
+	.include "data/maps/MtPyre_3F_Alternate/scripts.inc"
+
+	.include "data/maps/MtPyre_6F_Alternate/scripts.inc"
+
+	.include "data/maps/MtPyre_1F_Alternate/scripts.inc"
+
+	.include "data/maps/MtPyre_5F_Alternate/scripts.inc"
+
+	.include "data/maps/MtPyre_2F_Alternate/scripts.inc"
+
+	.include "data/maps/MtPyre_Exterior_Alternate/scripts.inc"
+
+	.include "data/maps/MtPyre_Summit_Alternate/scripts.inc"
+
+	.include "data/maps/ShoalCave_StairsRoom/scripts.inc"
+
+	.include "data/maps/ShoalCave_LowerRoom/scripts.inc"
+
+	.include "data/maps/ShoalCave_InnerRoom/scripts.inc"
+
+	.include "data/maps/ShoalCave_EntranceRoom/scripts.inc"
+
+	.include "data/maps/ShoalCave_IceRoom/scripts.inc"
+
+	.include "data/maps/Route128_Alternate/scripts.inc"

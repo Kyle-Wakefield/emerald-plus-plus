@@ -1,0 +1,70 @@
+{
+  "id": "MAP_METEOR_FALLS_B1F_1R_ALTERNATE",
+  "name": "MeteorFalls_B1F_1R_Alternate",
+  "layout": "LAYOUT_METEOR_FALLS_B1F_1R_ALTERNATE",
+  "music": "MUS_CAVE_OF_ORIGIN",
+  "region_map_section": "MAPSEC_METEOR_FALLS",
+  "requires_flash": false,
+  "weather": "WEATHER_NONE",
+  "map_type": "MAP_TYPE_UNDERGROUND",
+  "allow_cycling": true,
+  "allow_escaping": true,
+  "allow_running": true,
+  "show_map_name": true,
+  "battle_scene": "MAP_BATTLE_SCENE_NORMAL",
+  "connections": null,
+  "object_events": [],
+  "warp_events": [
+    {
+      "x": 25,
+      "y": 36,
+      "elevation": 0,
+      "dest_map": "MAP_METEOR_FALLS_1F_1R_ALTERNATE",
+      "dest_warp_id": "1"
+    },
+    {
+      "x": 28,
+      "y": 27,
+      "elevation": 0,
+      "dest_map": "MAP_METEOR_FALLS_1F_1R_ALTERNATE",
+      "dest_warp_id": "2"
+    },
+    {
+      "x": 20,
+      "y": 36,
+      "elevation": 0,
+      "dest_map": "MAP_METEOR_FALLS_1F_1R_ALTERNATE",
+      "dest_warp_id": "5"
+    },
+    {
+      "x": 17,
+      "y": 3,
+      "elevation": 0,
+      "dest_map": "MAP_METEOR_FALLS_B1F_2R_ALTERNATE",
+      "dest_warp_id": "0"
+    },
+    {
+      "x": 5,
+      "y": 6,
+      "elevation": 0,
+      "dest_map": "MAP_METEOR_FALLS_1F_2R_ALTERNATE",
+      "dest_warp_id": "2"
+    },
+    {
+      "x": 3,
+      "y": 23,
+      "elevation": 0,
+      "dest_map": "MAP_METEOR_FALLS_1F_1R_ALTERNATE",
+      "dest_warp_id": "6"
+    },
+    {
+      "x": 7,
+      "y": 11,
+      "elevation": 0,
+      "dest_map": "MAP_METEOR_FALLS_1F_2R_ALTERNATE",
+      "dest_warp_id": "3"
+    }
+  ],
+  "coord_events": [],
+  "bg_events": []
+}

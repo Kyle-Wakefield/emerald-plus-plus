@@ -1,0 +1,49 @@
+{
+  "id": "MAP_SHOAL_CAVE_LOWER_ROOM",
+  "name": "ShoalCave_LowerRoom",
+  "layout": "LAYOUT_SHOAL_CAVE_LOWER_ROOM",
+  "music": "MUS_MT_PYRE",
+  "region_map_section": "MAPSEC_SHOAL_CAVE",
+  "requires_flash": false,
+  "weather": "WEATHER_NONE",
+  "map_type": "MAP_TYPE_UNDERGROUND",
+  "allow_cycling": true,
+  "allow_escaping": true,
+  "allow_running": true,
+  "show_map_name": true,
+  "battle_scene": "MAP_BATTLE_SCENE_NORMAL",
+  "connections": null,
+  "object_events": [],
+  "warp_events": [
+    {
+      "x": 7,
+      "y": 2,
+      "elevation": 0,
+      "dest_map": "MAP_SHOAL_CAVE_INNER_ROOM",
+      "dest_warp_id": "2"
+    },
+    {
+      "x": 2,
+      "y": 6,
+      "elevation": 0,
+      "dest_map": "MAP_SHOAL_CAVE_INNER_ROOM",
+      "dest_warp_id": "1"
+    },
+    {
+      "x": 19,
+      "y": 11,
+      "elevation": 0,
+      "dest_map": "MAP_SHOAL_CAVE_INNER_ROOM",
+      "dest_warp_id": "5"
+    },
+    {
+      "x": 28,
+      "y": 11,
+      "elevation": 0,
+      "dest_map": "MAP_SHOAL_CAVE_ICE_ROOM",
+      "dest_warp_id": "0"
+    }
+  ],
+  "coord_events": [],
+  "bg_events": []
+}

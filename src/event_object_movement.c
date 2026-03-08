@@ -58,6 +58,8 @@
 #include "constants/union_room.h"
 #include "constants/weather.h"
 
+static void DoTracksGroundEffect_SnowFootprints(struct ObjectEvent *objEvent, struct Sprite *sprite, bool8 isDeepSnow);
+
 #define SPECIAL_LOCALIDS_START (min(LOCALID_CAMERA, \
                                 min(LOCALID_PLAYER, \
                                     LOCALID_BERRY_BLENDER_PLAYER_END - MAX_RFU_PLAYERS + 1)))
@@ -10005,6 +10007,11 @@ void GroundEffect_DeepSandTracks(struct ObjectEvent *objEvent, struct Sprite *sp
     sGroundEffectTracksFuncs[objEvent->invisible ? TRACKS_NONE : info->tracks](objEvent, sprite, TRUE);
 }
 
+void GroundEffect_SnowTracks(struct ObjectEvent *objEvent, struct Sprite *sprite)
+{
+    DoTracksGroundEffect_SnowFootprints(objEvent, sprite, FALSE);
+}
+
 static void DoTracksGroundEffect_None(struct ObjectEvent *objEvent, struct Sprite *sprite, bool8 isDeepSand)
 {
 }
@@ -10057,6 +10064,22 @@ static void DoTracksGroundEffect_FootprintsC(struct ObjectEvent *objEvent, struc
     gFieldEffectArguments[4] = objEvent->facingDirection;
     gFieldEffectArguments[5] = objEvent->previousMetatileBehavior;
     FieldEffectStart(otherFootprintsB_FieldEffectData[isDeepSand]);
+}
+
+static void DoTracksGroundEffect_SnowFootprints(struct ObjectEvent *objEvent, struct Sprite *sprite, bool8 isDeepSnow)
+{
+    // First half-word is a Field Effect script id. (gFieldEffectScriptPointers)
+    u16 snowFootprints_FieldEffectData[2] = {
+        FLDEFF_SNOW_FOOTPRINTS,
+        FLDEFF_DEEP_SNOW_FOOTPRINTS
+    };
+
+    gFieldEffectArguments[0] = objEvent->previousCoords.x;
+    gFieldEffectArguments[1] = objEvent->previousCoords.y;
+    gFieldEffectArguments[2] = 149;
+    gFieldEffectArguments[3] = 2;
+    gFieldEffectArguments[4] = objEvent->facingDirection;
+    FieldEffectStart(snowFootprints_FieldEffectData[isDeepSnow]);
 }
 
 static void DoTracksGroundEffect_BikeTireTracks(struct ObjectEvent *objEvent, struct Sprite *sprite, bool8 isDeepSand)
@@ -10204,6 +10227,14 @@ void GroundEffect_Seaweed(struct ObjectEvent *objEvent, struct Sprite *sprite)
     FieldEffectStart(FLDEFF_BUBBLES);
 }
 
+static void GroundEffect_SandOrSnowTracks(struct ObjectEvent *objEvent, struct Sprite *sprite)
+{
+    if (MetatileBehavior_IsFootprints(objEvent->previousMetatileBehavior))
+        GroundEffect_SnowTracks(objEvent, sprite);
+    else
+        GroundEffect_SandTracks(objEvent, sprite);
+}
+
 static void (*const sGroundEffectFuncs[])(struct ObjectEvent *objEvent, struct Sprite *sprite) = {
     GroundEffect_SpawnOnTallGrass,      // GROUND_EFFECT_FLAG_TALL_GRASS_ON_SPAWN
     GroundEffect_StepOnTallGrass,       // GROUND_EFFECT_FLAG_TALL_GRASS_ON_MOVE
@@ -10212,7 +10243,7 @@ static void (*const sGroundEffectFuncs[])(struct ObjectEvent *objEvent, struct S
     GroundEffect_WaterReflection,       // GROUND_EFFECT_FLAG_WATER_REFLECTION
     GroundEffect_IceReflection,         // GROUND_EFFECT_FLAG_ICE_REFLECTION
     GroundEffect_FlowingWater,          // GROUND_EFFECT_FLAG_SHALLOW_FLOWING_WATER
-    GroundEffect_SandTracks,            // GROUND_EFFECT_FLAG_SAND
+    GroundEffect_SandOrSnowTracks,      // GROUND_EFFECT_FLAG_SAND (dispatches to snow if footprints)
     GroundEffect_DeepSandTracks,        // GROUND_EFFECT_FLAG_DEEP_SAND
     GroundEffect_Ripple,                // GROUND_EFFECT_FLAG_RIPPLES
     GroundEffect_StepOnPuddle,          // GROUND_EFFECT_FLAG_PUDDLE

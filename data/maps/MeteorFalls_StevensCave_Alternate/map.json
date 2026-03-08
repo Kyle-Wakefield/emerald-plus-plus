@@ -1,0 +1,28 @@
+{
+  "id": "MAP_METEOR_FALLS_STEVENS_CAVE_ALTERNATE",
+  "name": "MeteorFalls_StevensCave_Alternate",
+  "layout": "LAYOUT_METEOR_FALLS_STEVENS_CAVE_ALTERNATE",
+  "music": "MUS_CAVE_OF_ORIGIN",
+  "region_map_section": "MAPSEC_METEOR_FALLS",
+  "requires_flash": false,
+  "weather": "WEATHER_NONE",
+  "map_type": "MAP_TYPE_UNDERGROUND",
+  "allow_cycling": true,
+  "allow_escaping": true,
+  "allow_running": true,
+  "show_map_name": true,
+  "battle_scene": "MAP_BATTLE_SCENE_NORMAL",
+  "connections": null,
+  "object_events": [],
+  "warp_events": [
+    {
+      "x": 10,
+      "y": 29,
+      "elevation": 0,
+      "dest_map": "MAP_METEOR_FALLS_1F_1R_ALTERNATE",
+      "dest_warp_id": "8"
+    }
+  ],
+  "coord_events": [],
+  "bg_events": []
+}

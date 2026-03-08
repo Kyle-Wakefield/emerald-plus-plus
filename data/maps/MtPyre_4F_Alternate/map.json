@@ -1,0 +1,63 @@
+{
+  "id": "MAP_MT_PYRE_4F_ALTERNATE",
+  "name": "MtPyre_4F_Alternate",
+  "layout": "LAYOUT_MT_PYRE_4F_ALTERNATE",
+  "music": "MUS_MT_PYRE",
+  "region_map_section": "MAPSEC_MT_PYRE",
+  "requires_flash": false,
+  "weather": "WEATHER_NONE",
+  "map_type": "MAP_TYPE_INDOOR",
+  "allow_cycling": true,
+  "allow_escaping": true,
+  "allow_running": true,
+  "show_map_name": true,
+  "battle_scene": "MAP_BATTLE_SCENE_NORMAL",
+  "connections": null,
+  "object_events": [],
+  "warp_events": [
+    {
+      "x": 2,
+      "y": 5,
+      "elevation": 0,
+      "dest_map": "MAP_MT_PYRE_3F_ALTERNATE",
+      "dest_warp_id": "1"
+    },
+    {
+      "x": 10,
+      "y": 1,
+      "elevation": 0,
+      "dest_map": "MAP_MT_PYRE_5F_ALTERNATE",
+      "dest_warp_id": "0"
+    },
+    {
+      "x": 9,
+      "y": 10,
+      "elevation": 0,
+      "dest_map": "MAP_MT_PYRE_3F_ALTERNATE",
+      "dest_warp_id": "4"
+    },
+    {
+      "x": 2,
+      "y": 12,
+      "elevation": 0,
+      "dest_map": "MAP_MT_PYRE_3F_ALTERNATE",
+      "dest_warp_id": "3"
+    },
+    {
+      "x": 12,
+      "y": 12,
+      "elevation": 0,
+      "dest_map": "MAP_MT_PYRE_5F_ALTERNATE",
+      "dest_warp_id": "3"
+    },
+    {
+      "x": 12,
+      "y": 10,
+      "elevation": 0,
+      "dest_map": "MAP_MT_PYRE_5F_ALTERNATE",
+      "dest_warp_id": "2"
+    }
+  ],
+  "coord_events": [],
+  "bg_events": []
+}
