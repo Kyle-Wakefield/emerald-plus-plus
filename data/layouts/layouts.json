@@ -4887,7 +4887,7 @@
       "width": 80,
       "height": 80,
       "primary_tileset": "gTileset_General",
-      "secondary_tileset": "gTileset_Cave",
+      "secondary_tileset": "gTileset_Mossdeep",
       "border_filepath": "data/layouts/Route124_Alternate/border.bin",
       "blockdata_filepath": "data/layouts/Route124_Alternate/map.bin"
     },
@@ -4897,7 +4897,7 @@
       "width": 80,
       "height": 36,
       "primary_tileset": "gTileset_General",
-      "secondary_tileset": "gTileset_Cave",
+      "secondary_tileset": "gTileset_Mossdeep",
       "border_filepath": "data/layouts/Route125_Alternate/border.bin",
       "blockdata_filepath": "data/layouts/Route125_Alternate/map.bin"
     },
@@ -5154,10 +5154,10 @@
     {
       "id": "LAYOUT_ROUTE128_ALTERNATE",
       "name": "Route128_Alternate_Layout",
-      "width": 80,
-      "height": 44,
+      "width": 60,
+      "height": 60,
       "primary_tileset": "gTileset_General",
-      "secondary_tileset": "gTileset_Mossdeep",
+      "secondary_tileset": "gTileset_Rustboro",
       "border_filepath": "data/layouts/Route128_Alternate/border.bin",
       "blockdata_filepath": "data/layouts/Route128_Alternate/map.bin"
     }

@@ -39738,7 +39738,7 @@
       "MOVE_CIRCLE_THROW",
       "MOVE_CROSS_CHOP",
       "MOVE_DETECT",
-      "MOVE_HI_JUMP_KICK",
+      "MOVE_HIGH_JUMP_KICK",
       "MOVE_HOWL",
       "MOVE_HIGH_JUMP_KICK"
     ],
@@ -39921,7 +39921,7 @@
       "MOVE_CIRCLE_THROW",
       "MOVE_CROSS_CHOP",
       "MOVE_DETECT",
-      "MOVE_HI_JUMP_KICK",
+      "MOVE_HIGH_JUMP_KICK",
       "MOVE_HOWL"
     ],
     "TutorMoves": []
@@ -67856,7 +67856,7 @@
       "MOVE_TEMPER_FLARE"
     ],
     "EggMoves": [
-      "MOVE_HI_JUMP_KICK",
+      "MOVE_HIGH_JUMP_KICK",
       "MOVE_SAND_ATTACK",
       "MOVE_SUCKER_PUNCH",
       "MOVE_SUPER_FANG",
@@ -67954,7 +67954,7 @@
       "MOVE_TEMPER_FLARE"
     ],
     "EggMoves": [
-      "MOVE_HI_JUMP_KICK",
+      "MOVE_HIGH_JUMP_KICK",
       "MOVE_SAND_ATTACK",
       "MOVE_SUCKER_PUNCH",
       "MOVE_SUPER_FANG"
@@ -68078,7 +68078,7 @@
       "MOVE_SCORCHING_SANDS"
     ],
     "EggMoves": [
-      "MOVE_HI_JUMP_KICK",
+      "MOVE_HIGH_JUMP_KICK",
       "MOVE_SAND_ATTACK",
       "MOVE_SUCKER_PUNCH",
       "MOVE_SUPER_FANG"
