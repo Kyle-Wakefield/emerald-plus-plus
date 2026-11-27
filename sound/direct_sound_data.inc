@@ -386,6 +386,62 @@ DirectSoundWaveData_unknown_16::
 DirectSoundWaveData_unknown_17::
 	.incbin "sound/direct_sound_samples/unknown_17.bin"
 
+	.align 2
+DirectSoundWaveData_new_bass_drum_1::
+    .incbin "sound/direct_sound_samples/new/Bass-Drum-1.bin"
+
+    .align 2
+DirectSoundWaveData_new_high_bongo::
+    .incbin "sound/direct_sound_samples/new/Korg-N1R-High-Bongo.bin"
+
+    .align 2
+DirectSoundWaveData_new_cabasa::
+    .incbin "sound/direct_sound_samples/new/Roland-SC-88-Cabasa.bin"
+
+    .align 2
+DirectSoundWaveData_new_fiddle_c5::
+    .incbin "sound/direct_sound_samples/new/Roland-SC-88-Fiddle-C5.bin"
+
+    .align 2
+DirectSoundWaveData_new_hand_clap::
+    .incbin "sound/direct_sound_samples/new/Roland-SC-88-Hand-Clap.bin"
+
+    .align 2
+DirectSoundWaveData_new_low_conga::
+    .incbin "sound/direct_sound_samples/new/Roland-SC-88-Low-Conga.bin"
+
+    .align 2
+DirectSoundWaveData_new_open_high_conga::
+    .incbin "sound/direct_sound_samples/new/Roland-SC-88-Open-High-Conga.bin"
+
+    .align 2
+DirectSoundWaveData_new_tambourine::
+    .incbin "sound/direct_sound_samples/new/Roland-SC-88-Tambourine.bin"
+
+	.align 2
+DirectSoundWaveData_new_pan_flute_c5::
+    .incbin "sound/direct_sound_samples/new/Roland-SC-88-Pan-Flute-C5.bin"
+
+    .align 2
+DirectSoundWaveData_new_violin_c5::
+    .incbin "sound/direct_sound_samples/new/Roland-SC-88-Violin-C5.bin"
+
+	.align 2
+DirectSoundWaveData_steel_string_guitar_c3::
+    .incbin "sound/direct_sound_samples/new/steel_string_guitar_c3.bin"
+
+	.align 2
+DirectSoundWaveData_alto_sax_c5::
+    .incbin "sound/direct_sound_samples/new/alto_sax_c5.bin"
+
+	.align 2
+DirectSoundWaveData_new_pedal_hi_hat::
+    .incbin "sound/direct_sound_samples/new/Roland-SC-88-Pedal-Hi-Hat.bin"
+
+	.align 2
+DirectSoundWaveData_new_low_bongo::
+    .incbin "sound/direct_sound_samples/new/Roland-SC-88-Low-Bongo.bin"
+
 .if P_CRIES_ENABLED == TRUE
 .if P_FAMILY_BULBASAUR == TRUE
 	.align 2

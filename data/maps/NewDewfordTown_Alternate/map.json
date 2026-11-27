@@ -2,7 +2,7 @@
   "id": "MAP_NEW_DEWFORD_TOWN_ALTERNATE",
   "name": "NewDewfordTown_Alternate",
   "layout": "LAYOUT_NEW_DEWFORD_TOWN_ALTERNATE",
-  "music": "MUS_DEWFORD",
+  "music": "MUS_TREASURETOWN",
   "region_map_section": "MAPSEC_NEW_DEWFORD_TOWN",
   "requires_flash": false,
   "weather": "WEATHER_SUNNY",

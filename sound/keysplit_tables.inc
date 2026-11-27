@@ -391,3 +391,36 @@
 	.byte 1  @ 105
 	.byte 1  @ 106
 	.byte 1  @ 107
+
+    .set TreasureTownPercussionKeySplit, . - 39
+    .byte 0 @ MIDI note 39: Hand Clap
+    .byte 0 @ 40
+    .byte 0 @ 41
+    .byte 0 @ 42
+    .byte 0 @ 43
+    .byte 1 @ MIDI note 44: Pedal Hi-Hat
+    .byte 0 @ 45
+    .byte 0 @ 46
+    .byte 0 @ 47
+    .byte 0 @ 48
+    .byte 0 @ 49
+    .byte 0 @ 50
+    .byte 0 @ 51
+    .byte 0 @ 52
+    .byte 0 @ 53
+    .byte 0 @ 54
+    .byte 0 @ 55
+    .byte 0 @ 56
+    .byte 0 @ 57
+    .byte 0 @ 58
+    .byte 0 @ 59
+    .byte 0 @ 60
+    .byte 2 @ MIDI note 61: Low Bongo
+    .byte 3 @ MIDI note 62: Mute High Conga
+    .byte 4 @ MIDI note 63: Open High Conga
+    .byte 5 @ MIDI note 64: Low Conga
+    .byte 0 @ 65
+    .byte 0 @ 66
+    .byte 0 @ 67
+    .byte 0 @ 68
+    .byte 0 @ 69
