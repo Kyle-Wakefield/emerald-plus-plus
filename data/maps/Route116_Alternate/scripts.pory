@@ -1,0 +1,41 @@
+mapscripts Route116_Alternate_MapScripts {}
+
+script Route116_Alternate_EventScript_Test_Trainer_1{
+    trainerbattle_single(TRAINER_TEST_ROUTE_116_1, Test_Battle_Intro_Route116_Alternate, Test_Battle_Outro_Route116_Alternate)
+	msgbox(Test_Battle_Post_Route116_Alternate, MSGBOX_AUTOCLOSE)
+	waitmessage
+	end
+}
+
+script Route116_Alternate_EventScript_Test_Trainer_2{
+    trainerbattle_single(TRAINER_TEST_ROUTE_116_2, Test_Battle_Intro_Route116_Alternate, Test_Battle_Outro_Route116_Alternate)
+	msgbox(Test_Battle_Post_Route116_Alternate, MSGBOX_AUTOCLOSE)
+	waitmessage
+	end
+}
+
+script Route116_Alternate_EventScript_Test_Trainer_3{
+    trainerbattle_single(TRAINER_TEST_ROUTE_116_3, Test_Battle_Intro_Route116_Alternate, Test_Battle_Outro_Route116_Alternate)
+	msgbox(Test_Battle_Post_Route116_Alternate, MSGBOX_AUTOCLOSE)
+	waitmessage
+	end
+}
+
+script Route116_Alternate_EventScript_Test_Trainer_4{
+    trainerbattle_single(TRAINER_TEST_ROUTE_116_4, Test_Battle_Intro_Route116_Alternate, Test_Battle_Outro_Route116_Alternate)
+	msgbox(Test_Battle_Post_Route116_Alternate, MSGBOX_AUTOCLOSE)
+	waitmessage
+	end
+}
+
+text Test_Battle_Intro_Route116_Alternate{
+	"Begin test"
+}
+
+text Test_Battle_Outro_Route116_Alternate{
+	"End test"
+}
+
+text Test_Battle_Post_Route116_Alternate{
+	"Test Completed"
+}

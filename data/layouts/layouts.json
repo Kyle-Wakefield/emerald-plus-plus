@@ -5160,6 +5160,16 @@
       "secondary_tileset": "gTileset_Rustboro",
       "border_filepath": "data/layouts/Route128_Alternate/border.bin",
       "blockdata_filepath": "data/layouts/Route128_Alternate/map.bin"
+    },
+    {
+      "id": "LAYOUT_RUSTURF_TUNNEL_ALTERNATE",
+      "name": "RusturfTunnel_Alternate_Layout",
+      "width": 36,
+      "height": 24,
+      "primary_tileset": "gTileset_General",
+      "secondary_tileset": "gTileset_RusturfTunnel",
+      "border_filepath": "data/layouts/RusturfTunnel_Alternate/border.bin",
+      "blockdata_filepath": "data/layouts/RusturfTunnel_Alternate/map.bin"
     }
   ]
 }

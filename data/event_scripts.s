@@ -1125,6 +1125,7 @@ EventScript_VsSeekerChargingDone::
 	.include "data/scripts/profile_man.inc"
 	.include "data/scripts/day_care.inc"
 	.include "data/scripts/flash.inc"
+	.include "data/scripts/cave.inc"
 	.include "data/scripts/players_house.inc"
 	.include "data/scripts/berry_blender.inc"
 	.include "data/text/mauville_man.inc"
@@ -1307,3 +1308,5 @@ EventScript_VsSeekerChargingDone::
 	.include "data/maps/ShoalCave_IceRoom/scripts.inc"
 
 	.include "data/maps/Route128_Alternate/scripts.inc"
+
+	.include "data/maps/RusturfTunnel_Alternate/scripts.inc"

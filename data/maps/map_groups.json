@@ -700,6 +700,7 @@
     "ShoalCave_InnerRoom",
     "ShoalCave_StairsRoom",
     "ShoalCave_LowerRoom",
-    "ShoalCave_IceRoom"
+    "ShoalCave_IceRoom",
+    "RusturfTunnel_Alternate"
   ]
 }

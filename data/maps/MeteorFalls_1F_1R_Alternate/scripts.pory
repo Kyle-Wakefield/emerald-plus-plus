@@ -1,0 +1,7 @@
+mapscripts MeteorFalls_1F_1R_Alternate_MapScripts {}
+
+script MeteorFalls_1F_1R_Alternate_EventScript_Congratulations_Sign{
+    lockall
+    msgbox("Congratulations!\pYou failed the puzzle.")
+    releaseall
+}

@@ -1,0 +1,41 @@
+mapscripts cave_MapScripts {}
+
+script Cave_EventScript_Flash_Check{
+    msgbox("initiate flash check", MSGBOX_AUTOCLOSE)
+    lockall
+    if (!flag(FLAG_BADGE01_GET)){
+        msgbox("It's too dark to continue. You don't\nhave the required badge to use flash.")
+        call(ForceLeaveCave)
+    }
+    else{
+        checkpartymove(MOVE_FLASH)
+        if (var(VAR_RESULT) == PARTY_SIZE){
+            msgbox("It's too dark to continue. You don't\nhave a Pokemon that knows flash.", MSGBOX_AUTOCLOSE)
+            call(ForceLeaveCave)
+        }
+        else{
+            msgbox("The cave is dark. Use Flash?", MSGBOX_YESNO)
+            if(var(VAR_RESULT) == YES){
+                call(UseFlash)
+            }
+            else{
+                msgbox("It's too dark to continue.", MSGBOX_AUTOCLOSE)
+                call(ForceLeaveCave)
+            }
+        }
+    }
+    releaseall
+    end
+}
+// StartCurrentWarp (s16 xCord, s16 yCord, u16 metatileBehavior)
+script ForceLeaveCave{
+    getplayerxy(VAR_TEMP_0, VAR_TEMP_1)
+    special(StartCurrentWarp, VAR_TEMP_0, VAR_TEMP_1, 0)
+    end
+}
+
+script UseFlash{
+    setvar(VAR_TEMP_0, 1)
+    msgbox("insert flash implementation here", MSGBOX_AUTOCLOSE)
+    end
+}

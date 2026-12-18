@@ -1,0 +1,10 @@
+mapscripts RusturfTunnel_Alternate_MapScripts {
+    MAP_SCRIPT_ON_FRAME_TABLE [
+        VAR_TEMP_1, 0: RusturfTunnel_Alternate_StartFlashCheck
+    ]
+}
+
+script RusturfTunnel_Alternate_StartFlashCheck {
+    setvar(VAR_TEMP_1, 1)
+    call(Cave_EventScript_Flash_Check)
+}

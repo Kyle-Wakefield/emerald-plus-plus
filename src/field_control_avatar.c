@@ -70,6 +70,7 @@ static const u8 *GetCoordEventScriptAtPosition(struct MapHeader *, u16, u16, u8)
 static const struct BgEvent *GetBackgroundEventAtPosition(struct MapHeader *, u16, u16, u8);
 static bool8 TryStartCoordEventScript(struct MapPosition *);
 static bool8 TryStartWarpEventScript(struct MapPosition *, u16);
+void StartCurrentWarp (s16 xCord, s16 yCord, u16 metatileBehavior);
 static bool8 TryStartMiscWalkingScripts(u16);
 static bool8 TryStartStepCountScript(u16);
 static void UpdateFriendshipStepCounter(void);
@@ -915,6 +916,11 @@ static bool8 TryStartWarpEventScript(struct MapPosition *position, u16 metatileB
         return TRUE;
     }
     return FALSE;
+}
+
+void StartCurrentWarp (s16 xCord, s16 yCord, u16 metatileBehavior){
+    struct MapPosition position = {xCord, yCord, PlayerGetElevation()};
+    TryStartWarpEventScript(&position, metatileBehavior);
 }
 
 static bool8 IsWarpMetatileBehavior(u16 metatileBehavior)

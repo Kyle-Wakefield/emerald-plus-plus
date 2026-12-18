@@ -1057,7 +1057,7 @@ void SetDefaultFlashLevel(void)
     else if (FlagGet(FLAG_SYS_USE_FLASH))
         gSaveBlock1Ptr->flashLevel = 1;
     else
-        gSaveBlock1Ptr->flashLevel = gMaxFlashLevel - 1;
+        gSaveBlock1Ptr->flashLevel = gMaxFlashLevel - 1; //changed from -1 for max darkness when entering a cave without flash
 }
 
 void SetFlashLevel(s32 flashLevel)

@@ -42378,3 +42378,159 @@ F_TRAINER_FEMALE |
             },
         },
     },
+#line 16957
+    [DIFFICULTY_NORMAL][TRAINER_TEST_ROUTE_116_1] =
+    {
+#line 16958
+        .trainerName = _("TEST"),
+#line 16959
+        .trainerClass = TRAINER_CLASS_BUG_CATCHER,
+#line 16960
+        .trainerPic = TRAINER_PIC_BUG_CATCHER,
+        .encounterMusic_gender =
+#line 16962
+            TRAINER_ENCOUNTER_MUSIC_MALE,
+#line 16963
+        .battleType = TRAINER_BATTLE_TYPE_SINGLES,
+#line 16964
+        .aiFlags = AI_FLAG_CHECK_BAD_MOVE,
+        .partySize = 1,
+        .party = (const struct TrainerMon[])
+        {
+            {
+#line 16966
+            .species = SPECIES_RATTATA,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 16970
+            .iv = TRAINER_PARTY_IVS(0, 0, 0, 0, 0, 0),
+#line 16967
+            .ability = ABILITY_GUTS,
+#line 16968
+            .lvl = 1,
+#line 16969
+            .nature = NATURE_QUIRKY,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            .moves = {
+#line 16971
+                MOVE_SPLASH,
+            },
+            },
+        },
+    },
+#line 16973
+    [DIFFICULTY_NORMAL][TRAINER_TEST_ROUTE_116_2] =
+    {
+#line 16974
+        .trainerName = _("TEST"),
+#line 16975
+        .trainerClass = TRAINER_CLASS_BUG_CATCHER,
+#line 16976
+        .trainerPic = TRAINER_PIC_BUG_CATCHER,
+        .encounterMusic_gender =
+#line 16978
+            TRAINER_ENCOUNTER_MUSIC_MALE,
+#line 16979
+        .battleType = TRAINER_BATTLE_TYPE_SINGLES,
+#line 16980
+        .aiFlags = AI_FLAG_CHECK_BAD_MOVE,
+        .partySize = 1,
+        .party = (const struct TrainerMon[])
+        {
+            {
+#line 16982
+            .species = SPECIES_RATTATA,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 16986
+            .iv = TRAINER_PARTY_IVS(0, 0, 0, 0, 0, 0),
+#line 16983
+            .ability = ABILITY_GUTS,
+#line 16984
+            .lvl = 1,
+#line 16985
+            .nature = NATURE_QUIRKY,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            .moves = {
+#line 16987
+                MOVE_SPLASH,
+            },
+            },
+        },
+    },
+#line 16989
+    [DIFFICULTY_NORMAL][TRAINER_TEST_ROUTE_116_3] =
+    {
+#line 16990
+        .trainerName = _("TEST"),
+#line 16991
+        .trainerClass = TRAINER_CLASS_BUG_CATCHER,
+#line 16992
+        .trainerPic = TRAINER_PIC_BUG_CATCHER,
+        .encounterMusic_gender =
+#line 16994
+            TRAINER_ENCOUNTER_MUSIC_MALE,
+#line 16995
+        .battleType = TRAINER_BATTLE_TYPE_SINGLES,
+#line 16996
+        .aiFlags = AI_FLAG_CHECK_BAD_MOVE,
+        .partySize = 1,
+        .party = (const struct TrainerMon[])
+        {
+            {
+#line 16998
+            .species = SPECIES_RATTATA,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 17002
+            .iv = TRAINER_PARTY_IVS(0, 0, 0, 0, 0, 0),
+#line 16999
+            .ability = ABILITY_GUTS,
+#line 17000
+            .lvl = 1,
+#line 17001
+            .nature = NATURE_QUIRKY,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            .moves = {
+#line 17003
+                MOVE_SPLASH,
+            },
+            },
+        },
+    },
+#line 17005
+    [DIFFICULTY_NORMAL][TRAINER_TEST_ROUTE_116_4] =
+    {
+#line 17006
+        .trainerName = _("TEST"),
+#line 17007
+        .trainerClass = TRAINER_CLASS_BUG_CATCHER,
+#line 17008
+        .trainerPic = TRAINER_PIC_BUG_CATCHER,
+        .encounterMusic_gender =
+#line 17010
+            TRAINER_ENCOUNTER_MUSIC_MALE,
+#line 17011
+        .battleType = TRAINER_BATTLE_TYPE_SINGLES,
+#line 17012
+        .aiFlags = AI_FLAG_CHECK_BAD_MOVE,
+        .partySize = 1,
+        .party = (const struct TrainerMon[])
+        {
+            {
+#line 17014
+            .species = SPECIES_RATTATA,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 17018
+            .iv = TRAINER_PARTY_IVS(0, 0, 0, 0, 0, 0),
+#line 17015
+            .ability = ABILITY_GUTS,
+#line 17016
+            .lvl = 1,
+#line 17017
+            .nature = NATURE_QUIRKY,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            .moves = {
+#line 17019
+                MOVE_SPLASH,
+            },
+            },
+        },
+    },

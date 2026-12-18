@@ -16953,3 +16953,67 @@ Quiet Nature
 - Sucker Punch  
 - Shadow Ball  
 - Taunt  
+
+=== TRAINER_TEST_ROUTE_116_1 ===
+Name: TEST
+Class: Bug Catcher
+Pic: Bug Catcher
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Check Bad Move
+
+Rattata
+Ability: Guts
+Level: 1
+Quirky Nature
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Splash
+
+=== TRAINER_TEST_ROUTE_116_2 ===
+Name: TEST
+Class: Bug Catcher
+Pic: Bug Catcher
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Check Bad Move
+
+Rattata
+Ability: Guts
+Level: 1
+Quirky Nature
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Splash
+
+=== TRAINER_TEST_ROUTE_116_3 ===
+Name: TEST
+Class: Bug Catcher
+Pic: Bug Catcher
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Check Bad Move
+
+Rattata
+Ability: Guts
+Level: 1
+Quirky Nature
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Splash
+
+=== TRAINER_TEST_ROUTE_116_4 ===
+Name: TEST
+Class: Bug Catcher
+Pic: Bug Catcher
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Check Bad Move
+
+Rattata
+Ability: Guts
+Level: 1
+Quirky Nature
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Splash
